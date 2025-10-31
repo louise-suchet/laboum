@@ -1,0 +1,16 @@
+.btn{display:inline-block;border-radius:999px;text-decoration:none;font-weight:700}
+.btn--primary{
+  padding:.9rem 1.25rem; color:#fff;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+  transform:translateY(0); transition:transform .2s ease, filter .2s ease;
+}
+
+.btn--primary {
+  font-family: var(--font-alt);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+.btn--primary:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn--primary:active{transform:translateY(0)}

@@ -1,0 +1,48 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Asset&family=Limelight&family=Monsieur+La+Doulaise&display=swap');
+@import url("components/reset.css");
+@import url("components/layout.css");
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/cards.css");
+@import url("components/avatar.css");
+@import url("./components/card.css");
+
+:root{
+  --font-title: 'Asset', serif;
+  --font-script: 'Monsieur La Doulaise', cursive;
+  --font-alt: 'Limelight', sans-serif;
+  --font-body: system-ui, -apple-system, 'Inter', sans-serif;
+}
+body{
+  font-family: var(--font-body);
+}
+
+:root{
+  --bg:#0f0f12;
+  --txt:#ffffff;
+  --ink:#0f0f12;
+  --paper:#ffffff;
+  --muted:#d9d9e3;
+  --accent:#ff7a59;
+  --accent-2:#8a5cff;
+  scroll-behavior:smooth;
+
+  /* === Polices === */
+  --font-title: 'Asset', serif;
+  --font-script: 'Monsieur La Doulaise', cursive;
+  --font-alt: 'Limelight', sans-serif;
+  --font-body: system-ui, -apple-system, 'Inter', sans-serif;
+}
+
+/* Accessoires communs éventuels */
+.section-title{
+  font-size: clamp(1.5rem, 1.6vw + 1rem, 2rem);
+  margin: 3rem 0 1rem;
+}
+
+/* La bannière utilise l'image 'image/boum.jpg' via le component banner.css.
+   Si ton banner.css s'attend à une image, assure-toi que la règle ressemble à :
+   .banner { background: url("../image/boum.jpg") center/cover no-repeat; }
+*/

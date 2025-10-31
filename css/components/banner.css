@@ -1,0 +1,60 @@
+
+.banner {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--txt);
+  padding: 6rem 1.25rem;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(15, 15, 18, 0.45) 0%,
+      rgba(15, 15, 18, 0.65) 70%,
+      rgba(15, 15, 18, 0.75) 100%
+    ),
+    url("../../image/boum.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  isolation: isolate;
+}
+
+.banner__title {
+  font-family: 'Limelight', sans-serif;
+  font-size: clamp(2.5rem, 4vw + 1rem, 4.2rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.banner__subtitle {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  font-size: clamp(1.05rem, 1.3vw + .6rem, 1.4rem);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 70ch;
+  margin: 0 auto 2rem auto;
+}
+
+@media (max-width: 560px) {
+  .banner {
+    min-height: 70vh;
+    padding: 4.5rem 1rem;
+    background-position: center top;
+  }
+
+  .banner__title {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .banner__subtitle {
+    font-size: 1rem;
+  }
+}
